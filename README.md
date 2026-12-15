@@ -2,6 +2,11 @@
 Rajureddy Dosa shop 
 
 
+#Ghee Dosa
+=> Dosa batter added
+=> Ghee added 
+=> Roasted dosa
+
 #Karam dosa
 =>Karam dosa started
 =>Dosa batter added
